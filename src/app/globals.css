@@ -56,3 +56,6 @@ label{display:block;font-weight:600;margin:14px 0 6px}
   border-radius:50%;pointer-events:none;z-index:1}
 .choices{gap:12px}
 section>.choices{margin-top:16px}
+
+.marker[aria-pressed="true"]{background:var(--accent);outline:2px solid #fff}
+.btn:disabled{cursor:not-allowed}
